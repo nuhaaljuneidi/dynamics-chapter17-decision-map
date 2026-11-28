@@ -236,16 +236,8 @@
 
     <div class="node l1 c-purple" data-depth="1" data-parent="n-root" id="n-no">
       <div class="t">NO — the point moves relative to the body</div>
-      <div class="sub">It slides along the body, or it is seen from a moving frame. Frame xyz fixed to the body, origin B:</div>
-      <div class="f"><span class="vec">v</span><sub>A</sub> = <span class="vec">v</span><sub>B</sub> + <span class="vec">v</span><sub>A rel</sub> + <span class="vec">ω</span> × <span class="vec">r</span><sub>A/B</sub></div>
-      <div class="f"><span class="vec">a</span><sub>A</sub> = <span class="vec">a</span><sub>B</sub> + <span class="vec">a</span><sub>A rel</sub> + 2<span class="vec">ω</span> × <span class="vec">v</span><sub>A rel</sub> + <span class="vec">α</span> × <span class="vec">r</span><sub>A/B</sub> − ω²<span class="vec">r</span><sub>A/B</sub></div>
+      <div class="sub">It slides along the body, or it is seen from a moving frame.</div>
       <div class="warn">Need ω, α of that body? Get them from the YES side first.</div>
-      <details>
-        <summary>Details</summary>
-        <div class="note">v<sub>A rel</sub>, a<sub>A rel</sub>: the motion of A seen by an observer riding on the body (along the slot or bar).</div>
-        <div class="note">2ω × v<sub>A rel</sub> is the Coriolis acceleration: it appears when A slides on a body that rotates.</div>
-        <div class="note">If A does not move on the body, v<sub>A rel</sub> = a<sub>A rel</sub> = 0 and these become the YES-side equations.</div>
-      </details>
     </div>
   </div>
 
@@ -288,10 +280,16 @@
     <div class="node w250 c-purple" data-depth="2" data-parent="n-no" id="n-sc">
       <div class="t">Sliding Contacts — §17.6</div>
       <div class="sub">A slides along a moving or rotating body.</div>
-      <div class="note">Pin in a slot, collar on a rotating bar. Attach xyz to the body A slides on.</div>
+      <div class="note">Pin in a slot, collar on a rotating bar. Attach xyz to the body A slides on, origin B.</div>
+      <div class="f"><span class="vec">v</span><sub>A</sub> = <span class="vec">v</span><sub>B</sub> + <span class="vec">ω</span> × <span class="vec">r</span><sub>A/B</sub> + <span class="vec">v</span><sub>A rel</sub></div>
+      <div class="f"><span class="vec">a</span><sub>A</sub> = <span class="vec">a</span><sub>B</sub> + <span class="vec">α</span> × <span class="vec">r</span><sub>A/B</sub> − ω²<span class="vec">r</span><sub>A/B</sub> + <span class="vec">a</span><sub>A rel</sub> + 2<span class="vec">ω</span> × <span class="vec">v</span><sub>A rel</sub></div>
+      <div class="note">First terms: as if A were glued to the body (§17.3, §17.5). New terms: the sliding, v<sub>A rel</sub>, a<sub>A rel</sub>, and the Coriolis term 2<span class="vec">ω</span> × <span class="vec">v</span><sub>A rel</sub>.</div>
       <details>
         <summary>Details</summary>
-        <div class="note">Typical unknowns: ω of the slotted bar, v<sub>A rel</sub> along the slot. Match i and j components.</div>
+        <div class="note">v<sub>A rel</sub>, a<sub>A rel</sub>: the motion of A seen by an observer riding on the body, along the slot or bar. a<sub>A rel</sub> = 0 if A slides at constant speed.</div>
+        <div class="note">2<span class="vec">ω</span> × <span class="vec">v</span><sub>A rel</sub> (Coriolis): never zero when the body turns AND A slides. It points across the slot: turn v<sub>A rel</sub> 90° the same way ω turns.</div>
+        <div class="note">No sliding? v<sub>A rel</sub> = a<sub>A rel</sub> = 0 and you get the YES-side equations back exactly.</div>
+        <div class="note">Typical unknowns: ω of the slotted bar, v<sub>A rel</sub> along the slot. Velocity first, then acceleration. Match i and j components.</div>
         <div class="note">A piston in a <em>fixed</em> guide is not §17.6: its pin is fixed to the connecting rod (YES side).</div>
       </details>
     </div>
@@ -299,7 +297,7 @@
     <div class="node w250 c-purple" data-depth="2" data-parent="n-no" id="n-mf">
       <div class="t">Moving Reference Frames — §17.7</div>
       <div class="sub">The general version of §17.6: motion seen from any moving frame.</div>
-      <div class="note">An observer in a vehicle, a ship, a plane, or on a turntable. Same equations; B is the frame’s origin.</div>
+      <div class="note">An observer in a vehicle, a ship, a plane, or on a turntable. Same equations as §17.6; B is the frame’s origin.</div>
       <details>
         <summary>Details</summary>
         <div class="note">Frame on a vehicle moving on a curve of radius ρ: ω = v<sub>B</sub>/ρ,&nbsp; α = (a<sub>t</sub>)<sub>B</sub>/ρ.</div>
