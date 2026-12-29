@@ -176,6 +176,13 @@
     #n-root{order:0} #n-yes{order:1} #n-trans{order:2} #n-fixed{order:3} #n-gpm{order:4}
     #n-relv{order:5} #n-ic{order:6} #n-acc{order:7} #n-no{order:8} #n-sc{order:9} #n-mf{order:10}
   }
+  .wheel-check{max-width:980px;margin:18px auto;padding:16px;background:white;border-left:4px solid var(--gold);line-height:1.55;font-size:15px}
+  .wheel-check h2{font-size:18px;color:var(--navy);margin:0}
+  .wheel-check p{margin:8px 0}
+  .wheel-check summary{cursor:pointer;color:var(--blue);font-weight:bold;padding:10px 0}
+  .wheel-check summary:focus-visible{outline:2px solid var(--blue)}
+  .wheel-check details{border-top:1px solid #c8d0da}
+  body.exporting .wheel-check{display:none}
 </style>
 </head>
 <body>
@@ -350,6 +357,25 @@
 
 </div>
 
+<section class="wheel-check" aria-labelledby="wheel-title">
+  <h2 id="wheel-title">Quick check · A wheel rolling without slipping</h2>
+  <p>A wheel of radius 0.30 m rolls to the right on stationary, level ground. Its center C moves at a constant 3.0 m/s. Point P is a painted dot on the rim that touches the ground at this instant.</p>
+  <p>Predict the velocity and acceleration of P relative to the ground. Which part of the decision map applies to each?</p>
+  <details>
+    <summary>1. Find the angular speed</summary>
+    <p>The wheel translates and rotates, so choose <strong>general plane motion</strong>. Rolling without slipping gives ω = v<sub>C</sub>/R = 3.0/0.30 = <strong>10 rad/s clockwise</strong>.</p>
+  </details>
+  <details>
+    <summary>2. Check the velocity of P</summary>
+    <p>Use <strong>relative velocity</strong>. The center moves right at 3.0 m/s. At the bottom of the wheel, rotation contributes 3.0 m/s to the left. The two cancel, so <strong>v<sub>P</sub> = 0 m/s</strong>. P is the instantaneous center of zero velocity.</p>
+  </details>
+  <details>
+    <summary>3. Check the acceleration of P</summary>
+    <p>Use <strong>relative acceleration</strong> from C. The center moves at constant velocity and the wheel spins at constant angular speed, so the center acceleration and tangential term both vanish.</p>
+    <p>The normal acceleration points from P toward C. Its magnitude is ω²R = 10² × 0.30 = <strong>30 m/s² upward</strong>.</p>
+    <p>The painted dot stops for just an instant, then rises. A different point on the rim takes its place at the ground.</p>
+  </details>
+</section>
 <footer class="guidance">
   <div class="t">First ask about the point, then about the body — and always find velocities before accelerations.</div>
   <div>• Same-body rule: v<sub>A</sub> = v<sub>B</sub> + ω × r<sub>A/B</sub> works only when A and B are both fixed to the same rigid body.</div>
